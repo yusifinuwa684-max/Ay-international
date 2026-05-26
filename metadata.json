@@ -1,0 +1,8 @@
+{
+  "name": "Remix: YA ADVERTISING",
+  "description": "A secure advertising platform for businesses to promote products, featuring custom pricing management and professional user administration tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
